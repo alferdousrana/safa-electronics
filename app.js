@@ -18,7 +18,7 @@
     { id: "shanghai", name: "Shanghai Mitsubishi", code: "SHANGHAI", company: "Shanghai Mitsubishi Elevator Co. Ltd.", country: "China", address: "" },
   ];
   const DEFAULT_PEOPLE = [
-    { id: "rakib", name: "Rifatullah Rakib", designation: "Director", phone: "01742311865, 01611164296", email: "rifatullah6596@gmail.com" },
+    { id: "rakib", name: "Rifatullah Rakib", designation: "Director", phone: "01611164296", email: "rifatullah6596@gmail.com" },
     { id: "mostak", name: "Kh.Mostak Ali", designation: "Managing Director", phone: "01742311865", email: "shuhashali@gmail.com" },
   ];
   const today = () => { const d = new Date(); return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`; };
